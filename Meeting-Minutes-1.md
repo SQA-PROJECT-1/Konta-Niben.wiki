@@ -1,6 +1,4 @@
 
-![AssinDutyMeetingMinutes1](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/a40aa063-4fce-4a28-ba47-8e48c3ba8c28)
-![AssinDutyMeetingMinutes1](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/ba47d082-61a5-4ee2-b670-8aea9aa24f79)
 Date/Location: 27-11-2023 at 11:00 AM in Zoom.
 Attendees: Fiha (FH), Monira (MN), Sakib (SK), Tazim (TZ), Palash(PL)
 Start Time: 11:00 AM
@@ -30,3 +28,5 @@ Actions
 5.	Scrum Meeting (To Do)
 	Tazim is assigned to prepare scrum meeting 2 agenda.
 
+
+![AssinDutyMeetingMinutes1](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/ba47d082-61a5-4ee2-b670-8aea9aa24f79)
