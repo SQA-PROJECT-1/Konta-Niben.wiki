@@ -83,7 +83,7 @@ iv.	Unit test files should use the same name as its corresponding file. For Exam
 
 v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and should be named in camelCase. For Example: LoginScreen.css(for components), global.css(for global styles)
 
-2.	## Folderize the components:
+## 2.	 Folderize the components:
  We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
 
 components/
@@ -98,8 +98,9 @@ export { MyComponent }; ✅
 export const MyComponent = ...; ✅
 export type MyComponentType = ...; ✅
 
-4.	## Brace Placement:
+## 4. Brace Placement:
  Place opening braces on the same line as the function or statement. Use a new line for the closing brace.
+
 // Good
 function myFunction() {
   // code
@@ -109,7 +110,11 @@ function myFunction()
 {
   // code
 }
-5.	Props: We will destructure props in the function parameters for better readability.
+
+
+## 5.	Props:
+
+ We will destructure props in the function parameters for better readability.
 
 // Good
 function MyComponent({ prop1, prop2 }) {
@@ -123,15 +128,19 @@ function MyComponent(props) {
 
 
 
-6.	Conditional Rendering: We will use ternary operators or logical operators for concise conditional rendering.
+## 6.Conditional Rendering: 
+
+We will use ternary operators or logical operators for concise conditional rendering.
 // Good
 {isLoggedIn ? <LogoutButton /> : <LoginButton />}
 // Bad
 {isLoggedIn && <LogoutButton />}
 {isLoggedIn || <LoginButton />}
-7.	We will avoid Inline CSS.
-8.	Separate all your service calls into a separate file. If it’s a big project try to split the services into multiple files. (name convention :module_name.service.js).
-9.	We will use object destructuring:
+
+## 7.We will avoid Inline CSS.
+8.Separate all your service calls into a separate file. If it’s a big project try to split the services into multiple files. (name convention :module_name.service.js).
+
+## 9.We will use object destructuring:
 
 // Bad
 return (
