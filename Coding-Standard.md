@@ -91,8 +91,10 @@ components/
     LoginScreen.js
     LoginScreen.css
     LoginScreen.test.js
-3.	## Avoid default export:
+
+## 3. Avoid default export:
  Default exports don’t associate any name with the item being exported, meaning that any name can be applied during import. This may give us a flexibility, but if multiple developers imports the same module with different names or even non descriptive name, we are screwed. Named exports are explicit, forcing the consumer to import with the names the original author intended and removing any ambiguity.
+
 export default MyComponent; ❌
 export { MyComponent }; ✅
 export const MyComponent = ...; ✅
