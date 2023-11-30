@@ -62,8 +62,8 @@ Though it’s recommended to use async-await and avoid function parameters when 
  authenticateToken is the arrow function in this case
 
 # Coding Standards for React
-Coding standards help maintain consisten# cy, readability, and best practices across a codebase. 
-Sources:
+Coding standards help maintain consisten cy, readability, and best practices across a codebase. 
+# Sources:
  [React coding Standards and Practices | by Navita Singhal | Medium](https://medium.com/@navitasinghal77/react-coding-standards-and-practices-3b133bcaea8)
 [React code conventions and best practices | by Gaspar Nagy | Level Up Coding (gitconnected.com)](https://levelup.gitconnected.com/react-code-conventions-and-best-practices-433e23ed69aa)
 [React Coding Standards and Practices To Level Up Your Code - Jon D Jones](https://www.jondjones.com/frontend/react/react-tutorials/react-coding-standards-and-practices-to-level-up-your-code/)
@@ -83,20 +83,23 @@ iv.	Unit test files should use the same name as its corresponding file. For Exam
 
 v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and should be named in camelCase. For Example: LoginScreen.css(for components), global.css(for global styles)
 
-2.	## Folderize the components: We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
+2.	## Folderize the components:
+ We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
 
 components/
   LoginScreen/
     LoginScreen.js
     LoginScreen.css
     LoginScreen.test.js
-3.	Avoid default export: Default exports don’t associate any name with the item being exported, meaning that any name can be applied during import. This may give us a flexibility, but if multiple developers imports the same module with different names or even non descriptive name, we are screwed. Named exports are explicit, forcing the consumer to import with the names the original author intended and removing any ambiguity.
+3.	## Avoid default export:
+ Default exports don’t associate any name with the item being exported, meaning that any name can be applied during import. This may give us a flexibility, but if multiple developers imports the same module with different names or even non descriptive name, we are screwed. Named exports are explicit, forcing the consumer to import with the names the original author intended and removing any ambiguity.
 export default MyComponent; ❌
 export { MyComponent }; ✅
 export const MyComponent = ...; ✅
 export type MyComponentType = ...; ✅
 
-4.	Brace Placement: Place opening braces on the same line as the function or statement. Use a new line for the closing brace.
+4.	## Brace Placement:
+ Place opening braces on the same line as the function or statement. Use a new line for the closing brace.
 // Good
 function myFunction() {
   // code
