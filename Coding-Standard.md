@@ -2,7 +2,7 @@
 
 
 ![All](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/d40dbc31-a14b-4723-85cf-054590ac04c8)
-**# Coding Standards for Our E-commerce Site Project**
+# **# Coding Standards for Our E-commerce Site Project**
 
 Project Name: Kontaniben? –  an E-commerce site.
 Programming Language: Javascript. 
@@ -27,7 +27,7 @@ iii.	 Secrect key
  
 ![5](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/6d36607e-78c3-4b7e-a401-87d1f377aa99)
 
-**# Error Handling Practices**
+# **# Error Handling Practices**
 Use Async-Await or promises for async error handling
 **# Code Style Practices**
 1.	Use ESLint :
