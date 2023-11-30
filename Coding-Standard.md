@@ -1,8 +1,7 @@
 
 
 
-![All](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/d40dbc31-a14b-4723-85cf-054590ac04c8)
-# **# Coding Standards for Our E-commerce Site Project**
+# Coding Standards for Our E-commerce Site Project
 
 Project Name: Kontaniben? –  an E-commerce site.
 Programming Language: Javascript. 
@@ -13,10 +12,12 @@ Source : [Node.js Coding Standards and Best Practices [Developer Guide] (perfoma
 # Project Structure Practices
 Divide the project backend into several parts like 
 1.	Routing folder for API's of the project 
+
  ![1](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/bff3c4f5-b95d-4a16-8271-6c453715cc2b)
 
 2.	Source folder for source code
 3.	Model folder for database schema 
+
  ![3](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/23fa1954-3feb-41ae-9bda-674e8590cdb6)
 
 4.	Authentication folder for user authentication
@@ -27,9 +28,9 @@ iii.	 Secrect key
  
 ![5](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/6d36607e-78c3-4b7e-a401-87d1f377aa99)
 
-# **# Error Handling Practices**
+# Error Handling Practices
 Use Async-Await or promises for async error handling
-**# Code Style Practices**
+# Code Style Practices
 1.	Use ESLint :
 [ESLint](https://eslint.org/) is the de-facto standard for checking possible code errors and fixing code style, not only to identify nitty-gritty spacing issues but also to detect serious code anti-patterns like developers throwing errors without classification.
 2.	Separate your statements properly :
@@ -60,14 +61,14 @@ Though it’s recommended to use async-await and avoid function parameters when 
 ![All](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/d40dbc31-a14b-4723-85cf-054590ac04c8)
  authenticateToken is the arrow function in this case
 
-**# Coding Standards for React**
+# Coding Standards for React
 Coding standards help maintain consisten# cy, readability, and best practices across a codebase. 
 Sources:
  [React coding Standards and Practices | by Navita Singhal | Medium](https://medium.com/@navitasinghal77/react-coding-standards-and-practices-3b133bcaea8)
 [React code conventions and best practices | by Gaspar Nagy | Level Up Coding (gitconnected.com)](https://levelup.gitconnected.com/react-code-conventions-and-best-practices-433e23ed69aa)
 [React Coding Standards and Practices To Level Up Your Code - Jon D Jones](https://www.jondjones.com/frontend/react/react-tutorials/react-coding-standards-and-practices-to-level-up-your-code/)
-Here are some coding standards for React that we will follow in our project:
-1.	Naming Conventions:
+# Coding Standard -React:
+1.	## Naming Conventions:
 i.	Component’s names should be written using pascal case. For Example: Header.js, LoginScreen.js.
 
 ii.	Non-components should be written using camel case. For Example:
@@ -82,7 +83,7 @@ iv.	Unit test files should use the same name as its corresponding file. For Exam
 
 v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and should be named in camelCase. For Example: LoginScreen.css(for components), global.css(for global styles)
 
-2.	Folderize the components: We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
+2.	## Folderize the components: We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
 
 components/
   LoginScreen/
