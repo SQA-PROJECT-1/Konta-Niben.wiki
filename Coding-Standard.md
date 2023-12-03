@@ -70,13 +70,18 @@ Coding standards help maintain consisten cy, readability, and best practices acr
 # Coding Standard -React:
 1.	## Naming Conventions:
 i.	Component’s names should be written using pascal case. 
-        For Example: Header.js, LoginScreen.js.
+        For Example: 
+                
+                    Header.js, LoginScreen.js.
 
 ii.	Non-components should be written using camel case. 
-        For Example: myUtilityFile.js, fetchApi.js.
+        For Example: 
+                  
+                    myUtilityFile.js, fetchApi.js.
 
 iii.	We will use camel case for JavaScript data types like variables, arrays, objects, functions, etc. 
         For Example: 
+
                      const variableName = ‘test’;
 
                      const userTypes = [ ... ]
@@ -84,7 +89,9 @@ iii.	We will use camel case for JavaScript data types like variables, arrays, ob
                      const getLastDigit = () => { ... }
 
 iv.	Unit test files should use the same name as its corresponding file. 
-        For Example: Header.test.js, LoginScreen.test.js, myUtilityFile.test.js.
+        For Example: 
+                   
+                    Header.test.js, LoginScreen.test.js, myUtilityFile.test.js.
 
 v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and 
         should be named in camelCase. 
@@ -99,11 +106,8 @@ v.	CSS files should be named the same as the component PascalCase. Global CSS wh
 
     components/
        LoginScreen/
-
           LoginScreen.js
-
           LoginScreen.css
-
           LoginScreen.test.js
 
 ## 3. Avoid default export:
@@ -121,95 +125,77 @@ v.	CSS files should be named the same as the component PascalCase. Global CSS wh
 ## 4. Brace Placement:
  Place opening braces on the same line as the function or statement. Use a new line for the closing brace.
 
-// Good
+    // Good
 
-function myFunction() {
+    function myFunction() {
 
-  // code
+       // code
 
-}
+    }
 
-// Bad
+    // Bad
 
-function myFunction()
-{
+    function myFunction()
+    {
 
-  // code
-
-}
+       // code
+    }
 
 
 ## 5.	Props:
 
  We will destructure props in the function parameters for better readability.
 
-// Good
+    // Good
+    function MyComponent({ prop1, prop2 }) {
 
-function MyComponent({ prop1, prop2 }) {
+       // code
+    }
 
-  // code
+    // Bad
+    function MyComponent(props) {
 
-}
+      // code using props.prop1 and props.prop2
 
-// Bad
-
-function MyComponent(props) {
-
-  // code using props.prop1 and props.prop2
-
-}
-
+    }
 
 
 ## 6.Conditional Rendering: 
 
 We will use ternary operators or logical operators for concise conditional rendering.
 
-// Good
+    // Good
 
-{isLoggedIn ? <LogoutButton /> : <LoginButton />}
+    {isLoggedIn ? <LogoutButton /> : <LoginButton />}
 
-// Bad
+    // Bad
 
-{isLoggedIn && <LogoutButton />}
+    {isLoggedIn && <LogoutButton />}
 
-{isLoggedIn || <LoginButton />}
+    {isLoggedIn || <LoginButton />}
 
-## 7.We will avoid Inline CSS.
-8.Separate all your service calls into a separate file. If it’s a big project try to split the services into multiple files. (name convention :module_name.service.js).
+## 7. We will avoid Inline CSS.
 
-## 9.We will use object destructuring:
+## 8. Separate all your service calls into a separate file. If it’s a big project try to split the services into multiple files. 
+(name convention :module_name.service.js).
 
-// Bad
+## 9. We will use object destructuring:
 
-return (
+    // Bad
+    return (
+      <>
+        <div> {user.name} </div>
+        <div> {user.age} </div>
+        <div> {user.profession} </div>
+      </>  
+     )
 
-  <>
-
-    <div> {user.name} </div>
-
-    <div> {user.age} </div>
-
-    <div> {user.profession} </div>
-
-  </>  
-
-)
-
-// Good
-
-const { name, age, profession } = user;
-
-return (
-
-  <>
-
-    <div> {name} </div>
-
-    <div> {age} </div>
-
-    <div> {profession} </div>
-
-</>  
-
-)
+    // Good
+    const { name, age, profession } = user;
+    return (
+      <>
+        <div> {name} </div>
+        <div> {age} </div>
+        <div> {profession} </div>
+      </>  
+      )
