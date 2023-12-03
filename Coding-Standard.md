@@ -89,6 +89,7 @@ iv.	Unit test files should use the same name as its corresponding file.
 v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and 
         should be named in camelCase. 
         For Example: 
+
                    LoginScreen.css(for components), 
 
                    global.css(for global styles)
@@ -96,26 +97,25 @@ v.	CSS files should be named the same as the component PascalCase. Global CSS wh
 ## 2.	 Folderize the components:
  We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
 
-components/
+    components/
+       LoginScreen/
 
-  LoginScreen/
+          LoginScreen.js
 
-    LoginScreen.js
+          LoginScreen.css
 
-    LoginScreen.css
-
-    LoginScreen.test.js
+          LoginScreen.test.js
 
 ## 3. Avoid default export:
  Default exports don’t associate any name with the item being exported, meaning that any name can be applied during import. This may give us a flexibility, but if multiple developers imports the same module with different names or even non descriptive name, we are screwed. Named exports are explicit, forcing the consumer to import with the names the original author intended and removing any ambiguity.
 
-export default MyComponent; ❌
+     export default MyComponent; ❌
 
-export { MyComponent }; ✅
+     export { MyComponent }; ✅
 
-export const MyComponent = ...; ✅
+     export const MyComponent = ...; ✅
 
-export type MyComponentType = ...; ✅
+     export type MyComponentType = ...; ✅
 
 
 ## 4. Brace Placement:
@@ -132,7 +132,6 @@ function myFunction() {
 // Bad
 
 function myFunction()
-
 {
 
   // code
@@ -165,10 +164,15 @@ function MyComponent(props) {
 ## 6.Conditional Rendering: 
 
 We will use ternary operators or logical operators for concise conditional rendering.
+
 // Good
+
 {isLoggedIn ? <LogoutButton /> : <LoginButton />}
+
 // Bad
+
 {isLoggedIn && <LogoutButton />}
+
 {isLoggedIn || <LoginButton />}
 
 ## 7.We will avoid Inline CSS.
@@ -177,19 +181,35 @@ We will use ternary operators or logical operators for concise conditional rende
 ## 9.We will use object destructuring:
 
 // Bad
+
 return (
+
   <>
+
     <div> {user.name} </div>
+
     <div> {user.age} </div>
+
     <div> {user.profession} </div>
+
   </>  
+
 )
+
 // Good
+
 const { name, age, profession } = user;
+
 return (
+
   <>
+
     <div> {name} </div>
+
     <div> {age} </div>
+
     <div> {profession} </div>
+
 </>  
+
 )
