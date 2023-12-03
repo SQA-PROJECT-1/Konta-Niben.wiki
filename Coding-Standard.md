@@ -77,7 +77,9 @@ ii.	Non-components should be written using camel case.
 
 iii.	We will use camel case for JavaScript data types like variables, arrays, objects, functions, etc. 
         For Example: const variableName = ‘test’;
+
                      const userTypes = [ ... ]
+
                      const getLastDigit = () => { ... }
 
 iv.	Unit test files should use the same name as its corresponding file. 
