@@ -62,13 +62,16 @@ Though it’s recommended to use async-await and avoid function parameters when 
  authenticateToken is the arrow function in this case
 
 # Coding Standards for React
-Coding standards help maintain consisten cy, readability, and best practices across a codebase. 
+Coding standards help maintain consistency, readability, and best practices across a codebase. 
 # Sources:
  [React coding Standards and Practices | by Navita Singhal | Medium](https://medium.com/@navitasinghal77/react-coding-standards-and-practices-3b133bcaea8)
+
 [React code conventions and best practices | by Gaspar Nagy | Level Up Coding (gitconnected.com)](https://levelup.gitconnected.com/react-code-conventions-and-best-practices-433e23ed69aa)
+
 [React Coding Standards and Practices To Level Up Your Code - Jon D Jones](https://www.jondjones.com/frontend/react/react-tutorials/react-coding-standards-and-practices-to-level-up-your-code/)
+
 # Coding Standard -React:
-1.	## Naming Conventions:
+## 1.	Naming Conventions:
 i.	Component’s names should be written using pascal case. 
         For Example: 
                 
@@ -160,7 +163,7 @@ v.	CSS files should be named the same as the component PascalCase. Global CSS wh
     }
 
 
-## 6.Conditional Rendering: 
+## 6. Conditional Rendering: 
 
 We will use ternary operators or logical operators for concise conditional rendering.
 
