@@ -76,7 +76,8 @@ ii.	Non-components should be written using camel case.
         For Example: myUtilityFile.js, fetchApi.js.
 
 iii.	We will use camel case for JavaScript data types like variables, arrays, objects, functions, etc. 
-        For Example: const variableName = ‘test’;
+        For Example: 
+                     const variableName = ‘test’;
 
                      const userTypes = [ ... ]
 
@@ -87,15 +88,22 @@ iv.	Unit test files should use the same name as its corresponding file.
 
 v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and 
         should be named in camelCase. 
-        For Example: LoginScreen.css(for components), global.css(for global styles)
+        For Example: 
+                   LoginScreen.css(for components), 
+
+                   global.css(for global styles)
 
 ## 2.	 Folderize the components:
  We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
 
 components/
+
   LoginScreen/
+
     LoginScreen.js
+
     LoginScreen.css
+
     LoginScreen.test.js
 
 ## 3. Avoid default export:
@@ -114,13 +122,21 @@ export type MyComponentType = ...; ✅
  Place opening braces on the same line as the function or statement. Use a new line for the closing brace.
 
 // Good
+
 function myFunction() {
+
   // code
+
 }
+
 // Bad
+
 function myFunction()
+
 {
+
   // code
+
 }
 
 
@@ -129,13 +145,19 @@ function myFunction()
  We will destructure props in the function parameters for better readability.
 
 // Good
+
 function MyComponent({ prop1, prop2 }) {
+
   // code
+
 }
 
 // Bad
+
 function MyComponent(props) {
+
   // code using props.prop1 and props.prop2
+
 }
 
 
