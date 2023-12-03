@@ -69,19 +69,23 @@ Coding standards help maintain consisten cy, readability, and best practices acr
 [React Coding Standards and Practices To Level Up Your Code - Jon D Jones](https://www.jondjones.com/frontend/react/react-tutorials/react-coding-standards-and-practices-to-level-up-your-code/)
 # Coding Standard -React:
 1.	## Naming Conventions:
-i.	Component’s names should be written using pascal case. For Example: Header.js, LoginScreen.js.
+i.	Component’s names should be written using pascal case. 
+        For Example: Header.js, LoginScreen.js.
 
-ii.	Non-components should be written using camel case. For Example:
-myUtilityFile.js, fetchApi.js.
+ii.	Non-components should be written using camel case. 
+        For Example: myUtilityFile.js, fetchApi.js.
 
-iii.	We will use camel case for JavaScript data types like variables, arrays, objects, functions, etc. For Example:
-const variableName = ‘test’;
-const userTypes = [ ... ]
-const getLastDigit = () => { ... }
+iii.	We will use camel case for JavaScript data types like variables, arrays, objects, functions, etc. 
+        For Example: const variableName = ‘test’;
+                     const userTypes = [ ... ]
+                     const getLastDigit = () => { ... }
 
-iv.	Unit test files should use the same name as its corresponding file. For Example: Header.test.js, LoginScreen.test.js, myUtilityFile.test.js.
+iv.	Unit test files should use the same name as its corresponding file. 
+        For Example: Header.test.js, LoginScreen.test.js, myUtilityFile.test.js.
 
-v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and should be named in camelCase. For Example: LoginScreen.css(for components), global.css(for global styles)
+v.	CSS files should be named the same as the component PascalCase. Global CSS which applies to all components should be placed in global.css and 
+        should be named in camelCase. 
+        For Example: LoginScreen.css(for components), global.css(for global styles)
 
 ## 2.	 Folderize the components:
  We will keep all related files in one folder. Here is the folder structure with naming conventions to be used:
