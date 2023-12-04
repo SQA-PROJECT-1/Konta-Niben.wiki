@@ -1,0 +1,1 @@
+[Coding Standard](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/CodingStandards.pdf)
