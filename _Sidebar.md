@@ -1,4 +1,5 @@
-1. Coding Standard
+## 1. Coding Standard
 
-![(https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/CodingStandards.pdf)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/Have_a_look-.png)
+[![Coding Standard](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/Have_a_look-.png)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/CodingStandards.pdf)
+
 
