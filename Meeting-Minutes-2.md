@@ -21,4 +21,4 @@ Scrum Meeting (To Do)
 
 
 
-![meetingminutes2](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/bc7d734d-6e97-4973-8426-82e4f4c0c688)
+![meetingminutes2](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/bc7d734d-6e97-4973-8426-82e4f4c0c688)`* * `
