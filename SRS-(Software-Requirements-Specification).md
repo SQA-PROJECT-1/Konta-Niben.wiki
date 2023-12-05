@@ -1,18 +1,18 @@
 # 1. Introduction
-* Purpose
-* Intended Audience
-* Intended Use
-* Product Scope
-* Risk Definition
+##  Purpose
+## Intended Audience
+##  Intended Use
+## Product Scope
+## Risk Definition
 
 #
   
 # 2. Overall Description
-* User Classes and Characteristics
-* User Needs
-* Operating Environment
-* Constraints
-* Assumptions
+## User Classes and Characteristics
+## User Needs
+## Operating Environment
+## Constraints
+## Assumptions
 
 #
 
