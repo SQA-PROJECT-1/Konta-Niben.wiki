@@ -1,23 +1,23 @@
 # 1. Introduction
-##  Purpose
-## Intended Audience
-##  Intended Use
-## Product Scope
-## Risk Definition
+## 1.1 Purpose
+## 1.2 Intended Audience
+## 1.3 Intended Use
+## 1.4 Product Scope
+## 1.5 Risk Definition
 
 #
   
 # 2. Overall Description
-## User Classes and Characteristics
-## User Needs
-## Operating Environment
-## Constraints
-## Assumptions
+## 2.1 User Classes and Characteristics
+## 2.2 User Needs
+## 2.3 Operating Environment
+## 2.4 Constraints
+## 2.5 Assumptions
 
 #
 
 # 3. Requirements
-## Functional Requirements
+## 3.1 Functional Requirements
 ### Order Method
 As a customer I want to quickly and effortlessly place an order for the selected products so that I can complete the purchase easily, quickly and effortlessly. 
 #### Success:
@@ -64,7 +64,7 @@ As a registered customer I want to easily view and track my purchase history So 
  * This page can’t be load
   
 
-## Nonfunctional Requirements
+## 3.2 Nonfunctional Requirements
 
 
 
