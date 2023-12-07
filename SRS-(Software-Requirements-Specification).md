@@ -128,7 +128,77 @@ User can save their interested product to the whish list this  signifying intere
 
 #### Failure : 
 1.	Poor internet connection .
-  
+
+### CRUD Operation:
+As a seller I want to see available products, add new products, update existing product and delete a product from the database easily, quickly and effortlessly.
+#### Success:
+1. Can see products in stock.
+2. New arrival products can be added.
+3. Can update the details of a product.
+4. A specific product can be deleted.
+
+#### Failure:
+1. Showing the message “Please fill out all the required fields information.”
+2. No database connection.
+3. Showing the confirmation message “Delete this product.”
+
+### Dashboard:
+As a seller I want to see the visual representation of daily, monthly selling rates of each products. Strategic data and about the most popular items in each category.
+#### Success:
+1. Can see the most popular product list.
+2. Selling rates with time will be displayed.
+3. Most selling price rate will be displayed.
+4. Reviews and ratings of brand will be displayed.
+#### Failure:
+1. No database connection.
+2. Please connect to the internet.
+
+### Product Status:
+As user I want to see the product status whether it is available or not in stock.
+#### Success:
+1. Available products will be displayed as “In Stock”.
+2. Product Quantity will be displayed.
+3. Number of sells on a particular product will be displayed.
+#### Failure:
+1. Please connect to the internet.
+2. Unavailable products will be displayed as “Out of Stock”.
+
+### Ongoing Offer:
+As a user, I want to see the ongoing offers easily so that I will be benefited.
+#### Success:
+1. You can check the ongoing offer.
+2. You can recommend any offer on specific product.
+3. You can get notifications on new offers.
+#### Failure:
+1. Please connect to the internet.
+2. Please login to see ongoing offers.
+3. Not available any offer on this product.
+
+
+### Chatbot Method:
+As a customer, I want to easily communicate with the product owner through a chatbot so that I can gather additional information about the products I am interested in.
+#### Success:
+1. Users can ask specific questions about a product, such as its feature specifications and availability.
+2. User Can directly speak with product owner about the product.
+3. User will get accurate and relevant information about the products.
+
+#### Failure:
+1. Please connect to the internet
+2. Please log in first to chat with the product owner.
+3. Something went wrong please try again later.
+### Rating Method:
+As a customer, I want to be able to easily provide feedback by rating a product so that I can share my experience with other potential buyers.
+#### Success:
+1. User can give a rating for our product.
+2. User can select a star rating from 1 to 5 (1 being the lowest and 5 being the highest).
+3. The overall product rating will be updated to reflect the new rating given to the product. Other users will be able to view and consider this updated rating when evaluating the product.
+#### Failure:
+1. Please connect to the internet.
+2. Please log in first to add a rating.
+3. Something went wrong please try again later.
+
+
+
 
 ## 3.2 Nonfunctional Requirements
 #### Performance requirements:
