@@ -1,5 +1,47 @@
 # 1. Introduction  
 # 2. Overall Description
+## 2.1 User Classes and Characteristics
+## 2.2 User Needs
+* **Efficient Shopping Experience:** Sometimes many people do not have enough time to go for shopping. Through this system, they can have a convenient and time-efficient shopping experience; they can easily find and purchase their desired products from the comfort of their homes.
+
+* **Product Requests and Customization:** Users can request specific products that may not be available in the system. This feature enhances user satisfaction by providing a personalized shopping experience.
+
+* **Transparent Pricing and Policies:** Users will get clear and transparent pricing, along with detailed product information. The system will also have return and refund policies.
+
+* **Secure Transactions:** Secure payment gateways will be integrated to protect users' financial information during transactions.
+
+* **Customer Support:** User will get a responsive customer support system. Multiple communication channels such as chat, email, and phone support will be available to ensure that users receive timely assistance.
+
+
+
+## 2.3 Operating Environment
+* Node.js and Express.js will run on JavaScript runtime environment and Node Package Manager (npm)
+* At first, it will operate on Google Chrome and Microsoft Edge.
+* For the client-side, the operating system of end-user devices (Windows, Android, macOS, Linux).
+* We also use windows for server-site but it’s good to use Linux for server-site.
+* Need CORS configurations to handle requests from different ports.
+* We will use MongoDB as a database for storing data in our project.
+* We will use GitHub for Distributing the data.
+
+## 2.4 Constraints
+* **Technology Constraints:** Use latest version of node.js, react and the npm packages we will install into our system.
+* **Database Constraints:** Use MongoDB atlas database because of it is “no sql” and it’s a online version so that different collaborator can access this database easily. 
+* **Internet Constraints:** Internet connection is always required while working on the system. One of the main reasons of it as we use online MongoDB database. 
+* **Developer Constraints:** Developer should need proper knowledge about React,Node.js.
+* **Security Constraints:** Secure our API so that other person use the API and can’t get essential data from our system, also secure our router so that unauthorized user can’t see web pages. When a user register account then his password can’t directly write into database use npm package called “bycript” for hashing password.  
+
+## 2.5 Assumptions
+**Provider’s Perspective:**
+ * We have assumed that our site will be running on a properly working web server and database system with an Internet connection that allows this system to perform all communications with clients.
+* We have assumed that regular backups of the database are performed to prevent data loss in the event of system failures or other unexpected circumstances.
+	
+**Client’s Perspective:**
+*  Users are expected to have a stable internet connection for optimal site performance.
+*  We have assumed that all of our clients have at least one smart phone to browse this site. 
+*  The users are capable of register and login in their own accounts in this online platform.
+*  Users are assumed to have access to email or phone number for order updates, promotions, and important announcements.
+
+
 # 3. Requirements
 ## 3.1 Functional Requirements
 ### Searching/ Sorting Products:
