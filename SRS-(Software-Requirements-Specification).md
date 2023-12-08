@@ -1,4 +1,48 @@
 # 1. Introduction  
+The Software Requirements Specification (SRS) serves as a user-friendly guide, bridging the understanding between customers and developers by outlining the precise functionality of the upcoming E-commerce platform. Organized into clear sections, it not only defines what the software can do but also addresses how it connects with external interfaces, showcases special features, and outlines design constraints for a straightforward and successful development process.
+## 1.1 Purpose:
+The purpose of our project (Konta-Niben) is to establish a user-friendly and efficient platform dedicated to selling products directly to customers. The primary objective is to provide a seamless and enjoyable shopping experience for individuals looking to purchase our products. This project aims to create a digital space where customers can easily browse through our offerings, make purchases, and have their chosen products delivered to their doorstep.
+By focusing exclusively on direct-to-customer sales, our goal is to streamline the buying process, making it straightforward for customers to find, select, and order products they desire. The project emphasizes user convenience, aiming to eliminate unnecessary complexities and offer a hassle-free online shopping experience.
+Additionally, this project seeks to leverage technology to enhance customer engagement and communication. Through effective use of the platform, we aim to keep customers informed about product updates, promotions, and other relevant information.
+
+## 1.2 Intended Audience:
+The intended audience for our e-commerce system's Software Requirements Specification (SRS) includes stakeholders such as project managers, developers, quality assurance teams, designers, and business analysts. Additionally, end-users, including customers and administrators, are part of the target audience to ensure the system meets their needs and expectations.
+## 1.3 Intended Use:
+Why we are building this website? Simple – to make life easier for both buyers and seller. Our e-commerce website is like a helpful friend, managing databases, and providing the authentic information at the right time. Whether you are an administrator, business analyst, developer, or a savvy shopper, this software is designed to help everyone in a better and seamless way.
+
+The software provides the following facilities to the administrator:
+*  Administrator can see, add, edit, delete product from the database easily.
+* Administrator can see the dashboard where graphical representation of selling growth is displayed to see the growth.
+
+The software provides the following facilities to the customer:
+* The customers register with their necessary information and get authenticated for authorized logging.
+* Customers can see all the updated information about products available by their category.
+* Customers can get notified about the offers and new arrivals.
+* After using shopping cart, customers can see the items they selected for purchase.
+* Check out option for the items they purchased.
+* After completing the payment procedure the products are sent to the customer’s address.
+* Customers can add products in their Wishlist.
+
+## 1.4 Product Scope:
+Imagine our website as a treasure trove of features! For administrators, it's a tool to add, edit, and delete products. Customers get a user-friendly experience with secure registration, easy browsing, and a shopping cart for hassle-free shopping. We've got comprehensive product details, multiple shipping options, and even strategic insights for administrators. It's a one-stop-shop for all your E-commerce needs. Our software provides the following product scopes:
+
+* Authentic and secure registration for the customers.
+* Specific product details with categorizations of products.
+* Easy and quick product searching facilities are available.
+* Creating a shopping cart so that customers can buy multiple items at a time.
+* Regular updates to registered customers about new arrivals and offers.
+* Graphical representation for administrators about the most popular items in each category.
+* A feedback mechanism, where customers can give feedback for the product which they purchased.
+
+## 1.5 Risk Definition:
+Every adventure comes with its challenges, and we're prepared. Here are the risks we've identified:
+
+* **Online Security Breach:** One of the biggest problems that come with the online world is its security risks. Think of it like guarding a castle. We need robust security to protect against hackers who might try to sneak in and access sensitive data. Hackers can breach the network and gain unprecedented access to sensitive information such as company data and customer’s credit card information. Our e-commerce website must be adequately protected.
+* **Client Disputes:** Sometimes, customers might not be happy. It's like handling a friendly disagreement. We're ready to address issues like refunds and ensure customer satisfaction.
+* **Seller Disputes:** Just like in a traditional store, we might face challenges with seller. We're keeping an eye on timely deliveries and maintaining a smooth relationship with our vendor.
+* **Shipment Problems:** Ever had a package arrive late or damaged? We get it. Our focus is on ensuring reliable and timely deliveries, avoiding issues like high fees or damaged goods.
+* **Credit Card Scams:** Picture it as protecting your wallet. We're putting measures in place to prevent unauthorized credit card use and ensure safe transactions.
+
 # 2. Overall Description
 ## 2.1 User Classes and Characteristics
 *  **Customer:** Users who will buy products from website .
