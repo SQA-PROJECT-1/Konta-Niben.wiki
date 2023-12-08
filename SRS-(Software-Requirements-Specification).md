@@ -329,4 +329,14 @@ As a customer, I want to be able to easily provide feedback by rating a product 
 
 
 #    Appendices
+## Glossary:
  
+* **npm** - npm is a package manager for the JavaScript programming language. It is used to manage and share packages of code written in JavaScript.
+* **macOS** - macOS is an operating system developed and marketed by Apple Inc. since 2001. It is the primary operating system for Apple's Mac computers.
+* **CORS** - CORS stands for Cross-Origin Resource Sharing, which is a mechanism that allows web browsers to request resources from different origins (domains, protocols, or ports) than the one that the page is loaded from.
+* **MongoDB** - MongoDB is a popular database software that supports a variety of use cases and data formats. It is based on a document data model that allows us to store and query data in JSON-like documents.
+* **API** - An API, or application programming interface, is a set of defined rules that enable different applications to communicate with each other. It acts as an intermediary layer that processes data transfers between systems, letting companies open their application data and functionality to external third-party developers, business partners, and internal departments within their companies.
+* **Bcrypt**- The bcrypt npm package is a JavaScript implementation of the bcrypt password hashing function that allows you to easily create a hash out of a password string.
+* **WAF** - Web Application Firewall
+* **CRUD** - CRUD is an acronym for Create, Read, Update, and Delete, the four fundamental operations of data storage.
+* **CAPTCHA** - CAPTCHA is a type of challenge–response test used in computing to determine whether the user is human in order to deter bot attacks and spam.
