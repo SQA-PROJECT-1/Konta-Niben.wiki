@@ -1,6 +1,12 @@
 # 1. Introduction  
 # 2. Overall Description
 ## 2.1 User Classes and Characteristics
+*  **Customer:** Users who will buy products from website .
+*  **Registered User:**  Users who will create account and login to website. 
+*  **Normal User:**  Users who will not create account.
+*  **Admin:**  Who will monitor all user related content like add product ,remove product etc.
+*  **Developer:** Users who will maintain and will develop the e-commerce website. 
+
 ## 2.2 User Needs
 * **Efficient Shopping Experience:** Sometimes many people do not have enough time to go for shopping. Through this system, they can have a convenient and time-efficient shopping experience; they can easily find and purchase their desired products from the comfort of their homes.
 
