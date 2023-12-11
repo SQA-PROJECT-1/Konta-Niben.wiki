@@ -21,6 +21,10 @@ Actions
 5.	PL will be scrum master for next meeting
 6.	FH will write meeting minutes.
 
+| Action | Allocated team members | Deadline |
+| :---         |     :---:      |          ---: |
+| SRS Introduction   | SK & PL     | 07/12/2023    |
+| Nonfunctional requirement & Description     | MN, FH, & TZ       | 07/12/2023      |
+| General meeting 3 agenda     | PL       | 07/12/2023      |
+| User Story     | FH, MN, TZ, PL & SK      | 07/12/2023      |
 
-
-![meetingminutes2](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/bc7d734d-6e97-4973-8426-82e4f4c0c688)
