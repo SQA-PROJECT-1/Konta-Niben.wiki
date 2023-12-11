@@ -17,11 +17,10 @@ Actions
 1.	FH will create SRS list in Trello
 2.	SK&PL will write SRS introduction
 3.	FH,MN&TZ will write non functional requirements and description 
-4.	FH,MN,TZ,PL&SK will write at least 2 user story regarding our project
-Scrum Meeting (To Do)
-	PL will be scrum master for next meeting
-	FH will write meeting minutes.
+4.	FH,MN,TZ,PL&SK will write at least 2 user story regarding our project Scrum Meeting (To Do)
+5.	PL will be scrum master for next meeting
+6.	FH will write meeting minutes.
 
 
 
-![meetingminutes2](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/bc7d734d-6e97-4973-8426-82e4f4c0c688)`* * `
+![meetingminutes2](https://github.com/SQA-PROJECT-1/SQA-PROJECT/assets/70653485/bc7d734d-6e97-4973-8426-82e4f4c0c688)
