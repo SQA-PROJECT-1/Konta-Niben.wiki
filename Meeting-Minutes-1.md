@@ -1,7 +1,10 @@
 
 Date/Location: 27-11-2023 at 11:00 AM in Zoom.
+
 Attendees: Fiha (FH), Monira (MN), Sakib (SK), Tazim (TZ), Palash(PL)
+
 Start Time: 11:00 AM
+
 End Time: 11:48 AM
 
 Decisions
