@@ -4,6 +4,6 @@
 
 ## 2. SRS
 
-[![Coding Standard](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/Have_a_look-.png)]
+[![Coding Standard](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/Have_a_look-.png)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/SRS_.pdf)
 
 
