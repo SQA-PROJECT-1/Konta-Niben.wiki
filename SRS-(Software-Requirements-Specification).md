@@ -106,10 +106,25 @@ As a customer, I want to search product so that I can find my required product e
    * Skin Type
    * Best Selling
    * Rating
+5. When a searched product is out of stock, users are presented with similar alternative products.
+6. The alternative products are relevant to the original search and meet the user's requirements.
+7. Users can easily navigate to view and purchase the suggested alternative products.
+
 #### Failure:
-1. If user search for a product that does not exist in the catalog, he/she receive a clear message indicating, “No products found”.
-2. If user encounter any technical issues during the search or filtering process, user receive an appropriate error message.
+1. If user encounter any technical issues during the search or filtering process, user receive an appropriate error message.
+2. If user have a poor internet connection, user receive a notification suggesting, “Please check your internet connection”.
+
+
+### Compare Between Products:
+As a customer, I want to compare products by searching so that I can make informed purchase decisions.
+#### Success:
+1. Users can select multiple products and compare their features side by side.
+2. The comparison results are displayed in a clear and understandable format, highlighting the differences between the products.
+#### Failure:
+1. If users are unable to compare products seamlessly or if the comparison results are not presented effectively, user receive a message accordingly.
+2. If user encounter any technical issues during comparison, user receive an appropriate error message.
 3. If user have a poor internet connection, user receive a notification suggesting, “Please check your internet connection”.
+
 
 ### Products Description:
 As a customer, I want to see the description about products to make purchase decision.
@@ -260,22 +275,27 @@ As a user, I want to see the ongoing offers easily so that I will be benefited.
 
 
 ### Chatbot Method:
-As a customer, I want to easily communicate with the product owner through a chatbot so that I can gather additional information about the products I am interested in.
+As a customer, I want to easily communicate with the service team through a chatbot so that I can gather additional information about the products I am interested in.
 #### Success:
 1. Users can ask specific questions about a product, such as its feature specifications and availability.
-2. User Can directly speak with product owner about the product.
+2. User Can directly speak with the service team about the product through phone call.
 3. User will get accurate and relevant information about the products.
 
 #### Failure:
 1. Please connect to the internet
-2. Please log in first to chat with the product owner.
+2. Please log in first to chat with the service team.
 3. Something went wrong please try again later.
+
+
 ### Rating Method:
 As a customer, I want to be able to easily provide feedback by rating a product so that I can share my experience with other potential buyers.
 #### Success:
-1. User can give a rating for our product.
+1. User can give a rating for a product.
 2. User can select a star rating from 1 to 5 (1 being the lowest and 5 being the highest).
-3. The overall product rating will be updated to reflect the new rating given to the product. Other users will be able to view and consider this updated rating when evaluating the product.
+3. Users can write a short review of a product.
+4. The overall product rating will be updated to reflect the new rating given to the product. Other users will be able to view and consider this updated rating when evaluating the product.
+5. Current/ recent ratings will be shown at first in the rating list.
+
 #### Failure:
 1. Please connect to the internet.
 2. Please log in first to add a rating.
