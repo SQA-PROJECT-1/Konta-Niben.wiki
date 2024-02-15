@@ -55,21 +55,26 @@ npm init jest@latest
 Jest uses "matchers" to let you test values in different ways. This document will introduce some commonly used matchers. For the full list, see the expect API doc.
 •	Common Matchers
 The simplest way to test a value is with exact equality.
+```
 test('two plus two is four', () => {
   expect(2 + 2).toBe(4);
 });
-
+```
 In this code, expect(2 + 2) returns an "expectation" object. You typically won't do much with these expectation objects except call matchers on them. In this code, .toBe(4) is the matcher. When Jest runs, it tracks all the failing matchers so that it can print out nice error messages for you.
 toBe uses Object.is to test exact equality. If you want to check the value of an object, use toEqual:
+```
 test('object assignment', () => {
   const data = {one: 1};
   data['two'] = 2;
   expect(data).toEqual({one: 1, two: 2});
 });
-
+```
 toEqual recursively checks every field of an object or array.
+
 toEqual ignores object keys with undefined properties, undefined array items, array sparseness, or object type mismatch. To take these into account use toStrictEqual instead.
+
 You can also test for the opposite of a matcher using not:
+```
 test('adding positive numbers is not zero', () => {
   for (let a = 1; a < 10; a++) {
     for (let b = 1; b < 10; b++) {
@@ -77,15 +82,17 @@ test('adding positive numbers is not zero', () => {
     }
   }
 });
-
-•	Truthiness
+```
+**Truthiness:**
 In tests, you sometimes need to distinguish between undefined, null, and false, but you sometimes do not want to treat these differently. Jest contains helpers that let you be explicit about what you want.
-•	toBeNull matches only null
-•	toBeUndefined matches only undefined
-•	toBeDefined is the opposite of toBeUndefined
-•	toBeTruthy matches anything that an if statement treats as true
-•	toBeFalsy matches anything that an if statement treats as false
+* toBeNull matches only null
+* toBeUndefined matches only undefined
+* toBeDefined is the opposite of toBeUndefined
+* toBeTruthy matches anything that an if statement treats as true
+* toBeFalsy matches anything that an if statement treats as false
+
 For example:
+```
 test('null', () => {
   const n = null;
   expect(n).toBeNull();
@@ -94,7 +101,8 @@ test('null', () => {
   expect(n).not.toBeTruthy();
   expect(n).toBeFalsy();
 });
-
+```
+```
 test('zero', () => {
   const z = 0;
   expect(z).not.toBeNull();
@@ -103,10 +111,12 @@ test('zero', () => {
   expect(z).not.toBeTruthy();
   expect(z).toBeFalsy();
 });
-
+```
 You should use the matcher that most precisely corresponds to what you want your code to be doing.
-•	Numbers
+
+**Numbers**
 Most ways of comparing numbers have matcher equivalents.
+```
 test('two plus two', () => {
   const value = 2 + 2;
   expect(value).toBeGreaterThan(3);
@@ -118,16 +128,18 @@ test('two plus two', () => {
   expect(value).toBe(4);
   expect(value).toEqual(4);
 });
-
+```
 For floating point equality, use toBeCloseTo instead of toEqual, because you don't want a test to depend on a tiny rounding error.
+```
 test('adding floating point numbers', () => {
   const value = 0.1 + 0.2;
   //expect(value).toBe(0.3);           This won't work because of rounding error
   expect(value).toBeCloseTo(0.3); // This works.
 });
-
-•	Strings
+```
+**Strings**
 You can check strings against regular expressions with toMatch:
+```
 test('there is no I in team', () => {
   expect('team').not.toMatch(/I/);
 });
@@ -135,9 +147,10 @@ test('there is no I in team', () => {
 test('but there is a "stop" in Christoph', () => {
   expect('Christoph').toMatch(/stop/);
 });
-
-Arrays and iterables
+```
+**Arrays and iterables**
 You can check if an array or iterable contains a particular item using toContain:
+```
 const shoppingList = [
   'diapers',
   'kleenex',
@@ -150,9 +163,10 @@ test('the shopping list has milk on it', () => {
   expect(shoppingList).toContain('milk');
   expect(new Set(shoppingList)).toContain('milk');
 });
-
-•	Exceptions
+```
+**Exceptions**
 If you want to test whether a particular function throws an error when it's called, use toThrow.
+```
 function compileAndroidCode() {
   throw new Error('you are using the wrong JDK!');
 }
@@ -169,7 +183,7 @@ test('compiling android goes as expected', () => {
   expect(() => compileAndroidCode()).toThrow(/^you are using the wrong JDK$/); // Test fails
   expect(() => compileAndroidCode()).toThrow(/^you are using the wrong JDK!$/); // Test pass
 });
-
+```
 Testing Asynchronous Code
 
 It's common in JavaScript for code to run asynchronously. When you have code that runs asynchronously, Jest needs to know when the code it is testing has completed, before it can move on to another test. Jest has several ways to handle this.
