@@ -245,9 +245,13 @@ As a seller I want to see available products, add new products, update existing 
 As a seller I want to see the visual representation of daily, monthly selling rates of each products. Strategic data and about the most popular items in each category.
 #### Success:
 1. Can see the most popular product list.
-2. Selling rates with time will be displayed.
-3. Most selling price rate will be displayed.
-4. Reviews and ratings of brand will be displayed.
+2. Can see total number of users.
+3. Can see total number of products.
+4. Can visualize brand wise products chart
+5. Can visualize Category/subcategory wise product chart
+6. Selling rates with time will be displayed.
+7. Most selling price rate will be displayed.
+8. Reviews and ratings of brand will be displayed.
 #### Failure:
 1. No database connection.
 2. Please connect to the internet.
