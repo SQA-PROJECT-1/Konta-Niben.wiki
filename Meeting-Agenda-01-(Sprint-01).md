@@ -11,14 +11,14 @@
 
 * The next week, we are going to work on Sprint 1.
 * We will use VS Code for 
-* Everyone should be able to use and be active in git, github wiki’s, Trello, Discord.
+* Everyone should be able to use and be active in Git, Github wikis, Trello, and Discord.
 
 
 ## Decisions Needed
 
-* Decision about selecting coding platform that the team will use in the project.
+* Decision about selecting a coding platform that the team will use in the project.
 
-* Decision about what features that the team will code in sprint 1.
+* Decision about what features the team will code in sprint 1.
 
 
 ## General Items
