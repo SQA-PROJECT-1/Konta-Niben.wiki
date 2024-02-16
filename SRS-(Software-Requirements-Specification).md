@@ -8,23 +8,23 @@ Additionally, this project seeks to leverage technology to enhance customer enga
 ## 1.2 Intended Audience:
 The intended audience for our e-commerce system's Software Requirements Specification (SRS) includes stakeholders such as project managers, developers, quality assurance teams, designers, and business analysts. Additionally, end-users, including customers and administrators, are part of the target audience to ensure the system meets their needs and expectations.
 ## 1.3 Intended Use:
-Why we are building this website? Simple – to make life easier for both buyers and seller. Our e-commerce website is like a helpful friend, managing databases, and providing the authentic information at the right time. Whether you are an administrator, business analyst, developer, or a savvy shopper, this software is designed to help everyone in a better and seamless way.
+Why we are building this website? Simple – to make life easier for both buyers and sellers. Our e-commerce website is like a helpful friend, managing databases, and providing authentic information at the right time. Whether you are an administrator, business analyst, developer, or a savvy shopper, this software is designed to help everyone in a better and seamless way.
 
 The software provides the following facilities to the administrator:
-*  Administrator can see, add, edit, delete product from the database easily.
-* Administrator can see the dashboard where graphical representation of selling growth is displayed to see the growth.
+*  Administrator can see, add, edit, and delete products from the database easily.
+* The Administrator can see the dashboard where the graphical representation of selling growth is displayed to see the growth.
 
 The software provides the following facilities to the customer:
 * The customers register with their necessary information and get authenticated for authorized logging.
 * Customers can see all the updated information about products available by their category.
 * Customers can get notified about the offers and new arrivals.
-* After using shopping cart, customers can see the items they selected for purchase.
-* Check out option for the items they purchased.
+* After using a shopping cart, customers can see the items they selected for purchase.
+* Check out the option for the items they purchased.
 * After completing the payment procedure the products are sent to the customer’s address.
-* Customers can add products in their Wishlist.
+* Customers can add products to their Wishlist.
 
 ## 1.4 Product Scope:
-Imagine our website as a treasure trove of features! For administrators, it's a tool to add, edit, and delete products. Customers get a user-friendly experience with secure registration, easy browsing, and a shopping cart for hassle-free shopping. We've got comprehensive product details, multiple shipping options, and even strategic insights for administrators. It's a one-stop-shop for all your E-commerce needs. Our software provides the following product scopes:
+Imagine our website as a treasure trove of features! For administrators, it's a tool to add, edit, and delete products. Customers get a user-friendly experience with secure registration, easy browsing, and a shopping cart for hassle-free shopping. We've got comprehensive product details, multiple shipping options, and even strategic insights for administrators. It's a one-stop shop for all your E-commerce needs. Our software provides the following product scopes:
 
 * Authentic and secure registration for the customers.
 * Specific product details with categorizations of products.
@@ -32,27 +32,27 @@ Imagine our website as a treasure trove of features! For administrators, it's a 
 * Creating a shopping cart so that customers can buy multiple items at a time.
 * Regular updates to registered customers about new arrivals and offers.
 * Graphical representation for administrators about the most popular items in each category.
-* A feedback mechanism, where customers can give feedback for the product which they purchased.
+* A feedback mechanism, where customers can give feedback for the product they purchased.
 
 ## 1.5 Risk Definition:
 Every adventure comes with its challenges, and we're prepared. Here are the risks we've identified:
 
 * **Online Security Breach:** One of the biggest problems that come with the online world is its security risks. Think of it like guarding a castle. We need robust security to protect against hackers who might try to sneak in and access sensitive data. Hackers can breach the network and gain unprecedented access to sensitive information such as company data and customer’s credit card information. Our e-commerce website must be adequately protected.
 * **Client Disputes:** Sometimes, customers might not be happy. It's like handling a friendly disagreement. We're ready to address issues like refunds and ensure customer satisfaction.
-* **Seller Disputes:** Just like in a traditional store, we might face challenges with seller. We're keeping an eye on timely deliveries and maintaining a smooth relationship with our vendor.
+* **Seller Disputes:** Just like in a traditional store, we might face challenges with the seller. We're keeping an eye on timely deliveries and maintaining a smooth relationship with our vendor.
 * **Shipment Problems:** Ever had a package arrive late or damaged? We get it. Our focus is on ensuring reliable and timely deliveries, avoiding issues like high fees or damaged goods.
 * **Credit Card Scams:** Picture it as protecting your wallet. We're putting measures in place to prevent unauthorized credit card use and ensure safe transactions.
 
 # 2. Overall Description
 ## 2.1 User Classes and Characteristics
-*  **Customer:** Users who will buy products from website .
-*  **Registered User:**  Users who will create account and login to website. 
-*  **Normal User:**  Users who will not create account.
-*  **Admin:**  Who will monitor all user related content like add product ,remove product etc.
-*  **Developer:** Users who will maintain and will develop the e-commerce website. 
+*  **Customer:** Users who will buy products from the website.
+*  **Registered User:**  Users who will create an account and log in to the website. 
+*  **Normal User:**  Users who will not create an account.
+*  **Admin:**  Who will monitor all user-related content like add product, remove product, etc.
+*  **Developer:** Users who will maintain and develop the e-commerce website. 
 
 ## 2.2 User Needs
-* **Efficient Shopping Experience:** Sometimes many people do not have enough time to go for shopping. Through this system, they can have a convenient and time-efficient shopping experience; they can easily find and purchase their desired products from the comfort of their homes.
+* **Efficient Shopping Experience:** Sometimes many people do not have enough time to go shopping. Through this system, they can have a convenient and time-efficient shopping experience; they can easily find and purchase their desired products from the comfort of their homes.
 
 * **Product Requests and Customization:** Users can request specific products that may not be available in the system. This feature enhances user satisfaction by providing a personalized shopping experience.
 
@@ -65,20 +65,20 @@ Every adventure comes with its challenges, and we're prepared. Here are the risk
 
 
 ## 2.3 Operating Environment
-* Node.js and Express.js will run on JavaScript runtime environment and Node Package Manager (npm)
+* Node.js and Express.js will run on the JavaScript runtime environment and Node Package Manager (npm)
 * At first, it will operate on Google Chrome and Microsoft Edge.
-* For the client-side, the operating system of end-user devices (Windows, Android, macOS, Linux).
-* We also use windows for server-site but it’s good to use Linux for server-site.
+* For the client side, the operating system of end-user devices (Windows, Android, macOS, Linux).
+* We also use Windows for the server-site but it’s good to use Linux for server site.
 * Need CORS configurations to handle requests from different ports.
 * We will use MongoDB as a database for storing data in our project.
 * We will use GitHub for Distributing the data.
 
 ## 2.4 Constraints
-* **Technology Constraints:** Use latest version of node.js, react and the npm packages we will install into our system.
-* **Database Constraints:** Use MongoDB atlas database because of it is “no sql” and it’s a online version so that different collaborator can access this database easily. 
-* **Internet Constraints:** Internet connection is always required while working on the system. One of the main reasons of it as we use online MongoDB database. 
+* **Technology Constraints:** Use the latest version of node.js, react, and the npm packages we will install into our system.
+* **Database Constraints:** Use MongoDB atlas database because it is “NoSQL” and it’s an online version so that different collaborators can access this database easily. 
+* **Internet Constraints:** An Internet connection is always required while working on the system. One of the main reasons of it that we use an online MongoDB database. 
 * **Developer Constraints:** Developer should need proper knowledge about React,Node.js.
-* **Security Constraints:** Secure our API so that other person use the API and can’t get essential data from our system, also secure our router so that unauthorized user can’t see web pages. When a user register account then his password can’t directly write into database use npm package called “bycript” for hashing password.  
+* **Security Constraints:** Secure our API so that other people use the API and can’t get essential data from our system, also secure our router so that unauthorized users can’t see web pages. When a user registers an account then his password can’t be directly written into the database use the npm package called “bcrypt” for hashing password.  
 
 ## 2.5 Assumptions
 **Provider’s Perspective:**
@@ -87,20 +87,20 @@ Every adventure comes with its challenges, and we're prepared. Here are the risk
 	
 **Client’s Perspective:**
 *  Users are expected to have a stable internet connection for optimal site performance.
-*  We have assumed that all of our clients have at least one smart phone to browse this site. 
-*  The users are capable of register and login in their own accounts in this online platform.
-*  Users are assumed to have access to email or phone number for order updates, promotions, and important announcements.
+*  We have assumed that all of our clients have at least one smartphone to browse this site. 
+*  The users are capable of registering and logging in to their accounts on this online platform.
+*  Users are assumed to have access to email or phone numbers for order updates, promotions, and important announcements.
 
 
 # 3. Requirements
 ## 3.1 Functional Requirements
 ### Searching/ Sorting Products:
-As a customer, I want to search product so that I can find my required product easily.
+As a customer, I want to search for products so that I can find my required product easily.
 #### Success:
-1. User can search his/her product by product name.
-2. User can search his/her product by category name.
-3. User can search his/her product by brand name.
-4. User can filter his/her products by 
+1. The user can search his/her product by product name.
+2. The user can search his/her product by category name.
+3. The user can search his/her product by brand name.
+4. The user can filter his/her products by 
    * Price Range.
    * Categories
    * Skin Type
@@ -111,8 +111,8 @@ As a customer, I want to search product so that I can find my required product e
 7. Users can easily navigate to view and purchase the suggested alternative products.
 
 #### Failure:
-1. If user encounter any technical issues during the search or filtering process, user receive an appropriate error message.
-2. If user have a poor internet connection, user receive a notification suggesting, “Please check your internet connection”.
+1. If the user encounters any technical issues during the search or filtering process, the user receives an appropriate error message.
+2. If the user has a poor internet connection, the user receives a notification suggesting, “Please check your internet connection”.
 
 
 ### Compare Between Products:
@@ -121,115 +121,115 @@ As a customer, I want to compare products by searching so that I can make inform
 1. Users can select multiple products and compare their features side by side.
 2. The comparison results are displayed in a clear and understandable format, highlighting the differences between the products.
 #### Failure:
-1. If users are unable to compare products seamlessly or if the comparison results are not presented effectively, user receive a message accordingly.
-2. If user encounter any technical issues during comparison, user receive an appropriate error message.
-3. If user have a poor internet connection, user receive a notification suggesting, “Please check your internet connection”.
+1. If users are unable to compare products seamlessly or if the comparison results are not presented effectively, the user receive a message accordingly.
+2. If the user encounters any technical issues during comparison, the user receives an appropriate error message.
+3. If the user has a poor internet connection, the user receives a notification suggesting, “Please check your internet connection”.
 
 
-### Products Description:
-As a customer, I want to see the description about products to make purchase decision.
+### Product Description:
+As a customer, I want to see the description of products to make purchase decisions.
 #### Success:
-1. User can see the detailed product descriptions that provide a clear understanding of the product.
-2. User can see the ingredients and materials of that product. 
-3. User can see the using procedure of that product.
-4. For skin and hair care products, user can see the specific skin or hair types for which the product is suitable.
+1. Users can see the detailed product descriptions that provide a clear understanding of the product.
+2. The user can see the ingredients and materials of that product. 
+3. The user can see the using procedure of that product.
+4. For skin and hair care products, the user can see the specific skin or hair types for which the product is suitable.
 5. Video description will also be added.
 
 ### Failure:
-1. If user have a poor internet connection, user receive a notification suggesting, “Please check your internet connection”.
-2. If a product description is unavailable, user should see a clear message indicating that information is currently not available and provide an option to be notified when it becomes available.
+1. If the user has a poor internet connection, the user receives a notification suggesting, “Please check your internet connection”.
+2. If a product description is unavailable, a user should see a clear message indicating that information is currently not available and provide an option to be notified when it becomes available.
 
 
 ### Product Recommendation:
 As a Customer, I want to see recommended products so that I can choose the best option easily.
 
 #### Success:
-1. User can see the recommended products according to his/her skin type.
-2. User can see the recommended products according to his/her age.
-3. User can see the recommended products according to his/her skin and hair concerns.
+1. The user can see the recommended products according to his/her skin type.
+2. The user can see the recommended products according to his/her age.
+3. The user can see the recommended products according to his/her skin and hair concerns.
 #### Failure:
-1. If there are no suitable product recommendations available for the user's skin type, user receive a message “No Product found” and offer alternative suggestions, such as browsing products by category.
-2. If there are technical issues preventing the generation of product recommendations, user should receive an error message and instructions for troubleshooting or contacting customer support.
-3. If user have a poor internet connection, user receive a notification suggesting, “Please check your internet connection”.
+1. If there are no suitable product recommendations available for the user's skin type, the user receives a message “No Product found” and offers alternative suggestions, such as browsing products by category.
+2. If technical issues are preventing the generation of product recommendations, the user should receive an error message and instructions for troubleshooting or contacting customer support.
+3. If the user has a poor internet connection, the user receives a notification suggesting, “Please check your internet connection”.
 
 
 
 ### Order Method:
-As a customer I want to quickly and effortlessly place an order for the selected products so that I can complete the purchase easily, quickly and effortlessly. 
+As a customer, I want to quickly and effortlessly place an order for the selected products so that I can complete the purchase easily, quickly, and effortlessly. 
 #### Success:
 1. Multiple products can be selected.
-2. Number of each product can be selected.
+2. The number of each product can be selected.
 3. Products can be added to the shopping cart.
-4. Can do pre-order for a product.
+4. Can do pre-orders for a product.
 
 #### Failure:
-1. The product is stock out.
+1. The product is stocked out.
 2. No internet connection.
-3. This page can’t be load.
+3. This page can’t be loaded.
 	
 ### Payment Method:
 As a customer I want to have a secure and smooth payment method for my orders so that I can complete the transaction effectively without any hassle.
 
 #### Success:
     
-1. Credit Card can be used for payment.
-2. Bkash account can be used for payment.
+1. Credit Cards can be used for payment.
+2. The Bkash account can be used for payment.
 3. Cash on delivery is allowed.
-4. A confirmation massage will be sent to the customer.
+4. A confirmation message will be sent to the customer.
 5. An e-receipt will be sent to the customer via mail.
        
 #### Failure:
-1. Showing the message -“Enter valid mobile no or Mail address”
+1. Showing the message -“Enter a valid mobile no or Mail address”
 2. Showing the message -“The selected District/ City/ Area/ Postal Code is not valid”
 3. Showing the message -“The applied coupon is not valid”
-4. Card is declined
+4. The card is declined
 5. There is no Bkash account for this number or don’t have sufficient balance
 6. No internet connection
 7. This page can’t be load
    
 
 ### Purchase History:
-As a registered customer I want to easily view and track my purchase history So that I can see past orders.
+As a registered customer, I want to easily view and track my purchase history So that I can see past orders.
 
 
 #### Success:
-1. All the purchase history will be shown with respective time.  
+1. All the purchase history will be shown at the respective time.  
     
 #### Failure:
 1.  No internet connection
 2.  This page can’t be load
 
 ### Shopping cart method:
- I want to have a cart so that i can keep track of the product that i have chosen to buy.
+ I want to have a cart so that I can keep track of the product that I have chosen to buy.
 
 #### Success:
-1. Selected products are added to the cart .
+1. Selected products are added to the cart.
 2. The number of selected products can be increased or decreased.
-3. List of product are shown into the cart if user added more than one product.
-4. Total price of the products are shown below .
-5. Checkout button is used to proceed the payment .
+3. A list of products is shown in the cart if the user adds more than one product.
+4. The total price of the products is shown below.
+5. The checkout button is used to proceed with the payment.
 
 
 #### Failure:
 1. No internet connection
 2. Product stock out!
 3. Can’t remove product because of failure of internet connection
-4.  Can’t remove product from cart because of some coding issue may happened.	
+4.  Can’t remove the product from the cart because of some coding issue that may happen.	
 
 
 ### Wishlist method:   
-I want to have a wishlist so that i can save the collections of desired product in my user account, signifying interest without immediate intent to purchase.
+I want to have a wishlist so that I can save the collections of desired products in my user account, signifying interest without immediate intent to purchase.
 
 #### Success:
 1. Add product to wish list successfully.
 2. See all items added to the wish list.
-3. Change the status of out of stock product.
+3. Change the status of out-of-stock products.
 
 #### Failure : 
-1.	Poor internet connection .
+1.	Poor internet connection.
 
 ### CRUD Operation:
-As a seller I want to see available products, add new products, update existing product and delete a product from the database easily, quickly and effortlessly.
+As a seller, I want to see available products, add new products, update existing products, and delete a product from the database easily, quickly, and effortlessly.
 #### Success:
 1. Can see products in stock.
 2. New arrival products can be added.
@@ -242,26 +242,26 @@ As a seller I want to see available products, add new products, update existing 
 3. Showing the confirmation message “Delete this product.”
 
 ### Dashboard:
-As a seller I want to see the visual representation of daily, monthly selling rates of each products. Strategic data and about the most popular items in each category.
+As a seller, I want to see the visual representation of the daily, and monthly selling rates of each product. Strategic data and about the most popular items in each category.
 #### Success:
 1. Can see the most popular product list.
-2. Can see total number of users.
-3. Can see total number of products.
-4. Can visualize brand wise products chart
-5. Can visualize Category/subcategory wise product chart
+2. Can see the total number of users.
+3. Can see the total number of products.
+4. Can visualize brand-wise products chart
+5. Can visualize Category/subcategory-wise product chart
 6. Selling rates with time will be displayed.
-7. Most selling price rate will be displayed.
-8. Reviews and ratings of brand will be displayed.
+7. Most selling price rates will be displayed.
+8. Reviews and ratings of the brand will be displayed.
 #### Failure:
 1. No database connection.
 2. Please connect to the internet.
 
 ### Product Status:
-As user I want to see the product status whether it is available or not in stock.
+As a user, I want to see the product status whether it is available or not in stock.
 #### Success:
 1. Available products will be displayed as “In Stock”.
 2. Product Quantity will be displayed.
-3. Number of sells on a particular product will be displayed.
+3. The number of sales on a particular product will be displayed.
 #### Failure:
 1. Please connect to the internet.
 2. Unavailable products will be displayed as “Out of Stock”.
@@ -270,20 +270,20 @@ As user I want to see the product status whether it is available or not in stock
 As a user, I want to see the ongoing offers easily so that I will be benefited.
 #### Success:
 1. You can check the ongoing offer.
-2. You can recommend any offer on specific product.
+2. You can recommend any offer on a specific product.
 3. You can get notifications on new offers.
 #### Failure:
 1. Please connect to the internet.
-2. Please login to see ongoing offers.
-3. Not available any offer on this product.
+2. Please log in to see ongoing offers.
+3. Not available no offer on this product.
 
 
 ### Chatbot Method:
 As a customer, I want to easily communicate with the service team through a chatbot so that I can gather additional information about the products I am interested in.
 #### Success:
 1. Users can ask specific questions about a product, such as its feature specifications and availability.
-2. User Can directly speak with the service team about the product through phone call.
-3. User will get accurate and relevant information about the products.
+2. The User Can directly speak with the service team about the product through a phone call.
+3. The user will get accurate and relevant information about the products.
 
 #### Failure:
 1. Please connect to the internet
@@ -294,11 +294,11 @@ As a customer, I want to easily communicate with the service team through a chat
 ### Rating Method:
 As a customer, I want to be able to easily provide feedback by rating a product so that I can share my experience with other potential buyers.
 #### Success:
-1. User can give a rating for a product.
+1. The user can give a rating for a product.
 2. User can select a star rating from 1 to 5 (1 being the lowest and 5 being the highest).
 3. Users can write a short review of a product.
 4. The overall product rating will be updated to reflect the new rating given to the product. Other users will be able to view and consider this updated rating when evaluating the product.
-5. Current/ recent ratings will be shown at first in the rating list.
+5. Current/ recent ratings will be shown first in the rating list.
 
 #### Failure:
 1. Please connect to the internet.
