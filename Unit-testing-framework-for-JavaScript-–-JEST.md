@@ -184,7 +184,7 @@ test('compiling android goes as expected', () => {
   expect(() => compileAndroidCode()).toThrow(/^you are using the wrong JDK!$/); // Test pass
 });
 ```
-Testing Asynchronous Code
+### Testing Asynchronous Code
 
 It's common in JavaScript for code to run asynchronously. When you have code that runs asynchronously, Jest needs to know when the code it is testing has completed, before it can move on to another test. Jest has several ways to handle this.
 
