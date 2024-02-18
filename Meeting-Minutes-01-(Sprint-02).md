@@ -38,3 +38,11 @@ Decisions
 
 Actions
 =======
+
+| Action | Allocated team members | Deadline |
+| :---         |     :---:      |          ---: |
+| CRUD Operation Implementation (Backend)   | TZ    | 12/02/2024    |
+| Searching / Sorting Implementation (Backend)    | PL       | 12/02/2024      |
+| Dashboard Implementation (UI)     | FH       | 12/02/2024      |
+| Shopping Cart Implementation (UI)     | MN      | 12/02/2024      |
+| Wish List Implementation (UI)     | SK      | 12/02/2024      |
