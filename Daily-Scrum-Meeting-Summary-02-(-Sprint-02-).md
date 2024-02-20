@@ -24,7 +24,7 @@
 
 **Task Completed:** Payment Button added.
 
-**Difficulties/ Issues:** Difficulties in implementing payment method.
+**Difficulties/ Issues:** Faced difficulties in implementing payment method.
 
 **Next Task:** Will implement the payment method.
 
