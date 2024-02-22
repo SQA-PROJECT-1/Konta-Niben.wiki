@@ -241,6 +241,7 @@ module.exports = additionCalculator;
 Here's what we did in the snippet above:
 1. The ...numbers code used JavaScript's [rest operator](https://codesweetly.com/javascript-rest-operator) (...) to put the function's arguments into an array.
 2. The numbers.reduce((sum, item) => sum + item, 0) code used JavaScript's [reduce()](https://codesweetly.com/javascript-reduce-method) method to sum up all the items in the numbers array.
+
 **Step 14:** Rerun the test
 Once you've finished refactoring your code, rerun the test to confirm that your program still works as expected.
 
