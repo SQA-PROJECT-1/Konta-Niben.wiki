@@ -13,9 +13,13 @@
 
 [![MVC](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Implementing_MVC_pattern_on_Node.pdf)
 
-## 5. TDD Report
+## 5. Unit Testing Tool
+
+[![UT](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Unit%20testing%20framework%20for%20JavaScript.pdf)
+
+## 6. TDD Report
 [![TDD](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Test-Driven_Development_in_JavaScript_.pdf)
 
-## 6. Continuous integration
+## 7. Continuous integration
 
-[![TDD](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Continuous%20Integration%20Testing.pdf)
+[![CI](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Continuous%20Integration%20Testing.pdf)
