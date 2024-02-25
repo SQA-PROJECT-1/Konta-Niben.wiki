@@ -16,7 +16,7 @@
 
 **Task Completed:** Implemented Merge with master and solved merge conflicts.
 
-**Difficulties/ Issues:**Faced difficulties while merging with master.
+**Difficulties/ Issues:** Faced difficulties while merging with master.
 
 **Next Task:** Will write Sprint-02 Retrospective. 
 
