@@ -6,6 +6,6 @@
 
 ## 2. SRS
 
-[![SRS](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/Have_a_look-.png)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Updated%20SRS%20.pdf)
+[![SRS](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Updated%20SRS%20.pdf)
 
 
