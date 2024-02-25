@@ -1,6 +1,6 @@
 ## 1. Coding Standard
 
-[![Coding Standard](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/master/resources/CodingStandards.pdf)
+[![Coding Standard](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20CodingStandards.pdf)
 
 ## 2. Documentation Tool
  [![Documentation Tool](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Documentation_Tool.pdf)
