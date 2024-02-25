@@ -24,7 +24,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
                   5.  Testing
                       i. Unit testing.
    **PL:**
-      **[Well Done]**- Searching/ is completely done in the following SDLC phase-
+      **[Well Done]**- Searching and Sorting is completely done in the following SDLC phase-
 
                   1.  Planning
                   2.  Define Requirements
