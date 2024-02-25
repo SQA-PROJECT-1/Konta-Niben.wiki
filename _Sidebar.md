@@ -14,7 +14,7 @@
 [![MVC](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Implementing_MVC_pattern_on_Node.pdf)
 
 ## 5. TDD Report
-[![TDD](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Implementing_MVC_pattern_on_Node.pdf)
+[![TDD](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Test-Driven_Development_in_JavaScript_.pdf)
 
 ## 6. Continuous integration
 
