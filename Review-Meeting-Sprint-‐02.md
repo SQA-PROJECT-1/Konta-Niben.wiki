@@ -17,6 +17,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
 **FH:**
       **[Well Done]**- Product Recommendation is completely done in the following SDLC phase-
 
+                1. Planning
                 2. Define Requirements
                 3. Designing
 		4. Test Driven Development (TDD)
@@ -43,6 +44,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
   **TZ:**
       **[Well Done]**- User CURD and authentication is completely done in the following SDLC phase-
 
+                1. Planning
                 2. Define Requirements
                 3. Designing
 		4. Test Driven Development (TDD)
@@ -73,6 +75,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
    **MN:**
       **[Well Done]**- Add To Cart frontend and Product Decription is completely done in the following SDLC phase-
 
+                1. Planning
                 2. Define Requirements
                 3. Designing
 		4. Test Driven Development (TDD)
