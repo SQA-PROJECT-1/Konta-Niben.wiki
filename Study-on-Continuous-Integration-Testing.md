@@ -7,6 +7,9 @@ Continuous Integration (CI) testing is a crucial practice in software developmen
 
 GitHub Actions is a powerful CI/CD service provided by GitHub that integrates seamlessly with our version control system (Git). It allows us to automate build, test, and deployment processes directly from our GitHub repository.
 
+![image](https://github.com/SQA-PROJECT-1/Konta-Niben/assets/79649070/41235deb-c3f8-40a5-936d-46efbe31a31e)
+
+
 ### **Step 2- Understanding Branches:**
 
 In our project, we have multiple branches, including `master`, `main`, `fiha`, `fiha-02`, `munira`, `munira2.0`, `tazim`, `tazim1.0`, `palash`, `sakib-01`, and `sakib-02`. Each branch represents a different development environment or feature branch where we work on specific tasks.
