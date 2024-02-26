@@ -17,11 +17,11 @@
 
 [![UT](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Unit%20testing%20framework%20for%20JavaScript.pdf)
 
-## 6. Sprint 1 Evaluation in Retrospect
+## 6. Sprint 01 Evaluation in Retrospect
 
 [![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint1%20Retrospective.pdf)
 
-## 7. Sprint 1 Review Meeting Minutes 
+## 7. Sprint 01 Review Meeting Minutes 
 
 [![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint-01_Review_Meeting.pdf)
 
@@ -31,3 +31,12 @@
 ## 9. Continuous integration
 
 [![CI](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Continuous%20Integration%20Testing(updated).pdf)
+
+## 10. Sprint 02 Review Meeting Minutes 
+
+[![S2R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint-02_Review_Meeting.pdf)
+
+## 11. Sprint 02 Evaluation in Retrospect
+
+[![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint1%20Retrospective.pdf)
+
