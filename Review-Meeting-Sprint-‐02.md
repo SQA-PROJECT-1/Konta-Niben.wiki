@@ -20,8 +20,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
                 1. Planning
                 2. Define Requirements
                 3. Designing
-		4. Test Driven Development (TDD)
-			i. Unit testing.
+		4. Test Driven Development (TDD): Unit testing.
                 5. Implementation 
 	 	6. Test & Refactor      
 	 	7. Continuous Integration (CI)
@@ -31,8 +30,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
 
                 2. Define Requirements
                 3. Designing
-		4. Test Driven Development (TDD)
-			i. Unit testing.
+		4. Test Driven Development (TDD): Unit testing.
                 5. Implementation 
 	 	6. Test & Refactor      
 	 	7. Continuous Integration (CI)
@@ -47,8 +45,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
                 1. Planning
                 2. Define Requirements
                 3. Designing
-		4. Test Driven Development (TDD)
-			i. Unit testing.
+		4. Test Driven Development (TDD): Unit testing.
                 5. Implementation 
 	 	6. Test & Refactor      
 	 	7. Continuous Integration (CI)
@@ -62,8 +59,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
                 1. Planning
                 2. Define Requirements
                 3. Designing
-		4. Test Driven Development (TDD)
-			i. Unit testing.
+		4. Test Driven Development (TDD): Unit testing.
                 5. Implementation 
 	 	6. Test & Refactor      
 	 	7. Continuous Integration (CI)
@@ -78,8 +74,7 @@ Discussing the ‘done’ and ‘what has not been done’ items of the Product 
                 1. Planning
                 2. Define Requirements
                 3. Designing
-		4. Test Driven Development (TDD)
-			i. Unit testing.
+		4. Test Driven Development (TDD): Unit testing.
                 5. Implementation 
 	 	6. Test & Refactor      
 	 	7. Continuous Integration (CI)
