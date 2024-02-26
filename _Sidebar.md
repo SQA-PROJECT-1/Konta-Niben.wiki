@@ -21,9 +21,13 @@
 
 [![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint1%20Retrospective.pdf)
 
-## 7. TDD Report
+## 7. Sprint 1 Review Meeting Minutes 
+
+[![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint-01_Review_Meeting.pdf)
+
+## 8. TDD Report
 [![TDD](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Test-Driven_Development_in_JavaScript_.pdf)
 
-## 8. Continuous integration
+## 9. Continuous integration
 
 [![CI](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Continuous%20Integration%20Testing(updated).pdf)
