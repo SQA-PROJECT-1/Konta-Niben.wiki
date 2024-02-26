@@ -17,7 +17,7 @@
 
 [![UT](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Unit%20testing%20framework%20for%20JavaScript.pdf)
 
-## 6. Sprint 01 Evaluation in Retrospect
+## 6. Retrospective: Sprint 01 
 
 [![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint1%20Retrospective.pdf)
 
@@ -36,7 +36,7 @@
 
 [![S2R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint-02_Review_Meeting.pdf)
 
-## 11. Sprint 02 Evaluation in Retrospect
+## 11. Retrospective: Sprint 02 
 
-[![S1R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint1%20Retrospective.pdf)
+[![S2R](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Sprint%202Retrospective.pdf)
 
