@@ -3,9 +3,22 @@
 
 Continuous Integration (CI) testing is a crucial practice in software development that ensures code quality and reliability by automating the testing process. In this document, we will explore how to implement CI testing using GitHub Actions as our CI tool in the context of our SWE group project. Our project is built using the MERN (MongoDB, Express.js, React.js, Node.js) stack, and we used Jest for unit testing.
 
+## Popular CI Tools
+
+* **Jenkins:** An open-source automation server that supports building, deploying, and automating projects.
+
+* **Travis CI:** A hosted CI service used to build and test projects hosted on GitHub and Bitbucket.
+
+* **CircleCI:** A cloud-based CI/CD platform that automates the software development process.
+
+* **GitLab CI/CD:** Integrated into GitLab, it provides CI/CD pipelines as part of GitLab's DevOps capabilities.
+
+* **GitHub Actions:** Provides CI/CD capabilities integrated directly into GitHub repositories.
+
+
 ### **Step 1- Choose GitHub Actions as CI Tool:**
 
-GitHub Actions is a powerful CI/CD service provided by GitHub that integrates seamlessly with our version control system (Git). It allows us to automate build, test, and deployment processes directly from our GitHub repository.
+GitHub Actions is a continuous integration and continuous delivery (CI/CD) platform that allows us to automate your build, test, and deployment pipeline. We can create workflows that build and test every pull request to our repository, or deploy merged pull requests to production.
 
 ![image](https://github.com/SQA-PROJECT-1/Konta-Niben/assets/79649070/41235deb-c3f8-40a5-936d-46efbe31a31e)
 
@@ -16,10 +29,24 @@ In our project, we have multiple branches, including `master`, `main`, `fiha`, `
 
 ### **Step 3- Setting Up CI Pipeline:**
 
+Terms commonly used in CI/CD Pipeline:
+
+* **workflow:** A workflow is a unit of automation from its start to finish, including the definition of what triggers the automation, what environment or other aspects should be taken into account during the automation, and what should happen as a result of the trigger.
+
+* **Job:** A job is a section of the workflow, and is made up of one or more steps. In this section of our workflow, the template defines the steps that make up the build job.
+
+* **Step:** A step represents one effect of the automation. A step could be defined as a GitHub Action, or another unit, like printing something to the console.
+
+* **Action:** An action is a piece of automation written in a way that is compatible with workflows. Actions can be written by GitHub, by the open source community, or we can write them ourself!
+
 We will create a CI pipeline using GitHub Actions to automate the testing process whenever code changes are pushed to the repository. This pipeline will consist of the following stages:
-•	Checkout Repository: This step ensures that the latest code changes are retrieved from the repository.
-•	Install Dependencies: Install project dependencies using npm or yarn.
-•	Run Tests: Execute unit tests using Jest to ensure code correctness.
+
+•	**Checkout Repository:** This step ensures that the latest code changes are retrieved from the repository.
+
+•	**Install Dependencies:** Install project dependencies using npm or yarn.
+
+•	**Run Tests:** Execute unit tests using Jest to ensure code correctness.
+
 
 ### **Step 4- Configuring CI Workflow:**
 
@@ -30,57 +57,44 @@ We will create a YAML configuration file (`.github/workflows/main.yml`) in the r
 4.	Write the YAML configuration for our CI workflow in this file. Below is an example of a basic CI workflow configuration:
 
 ```
-name: Continuous Integration
- 
+name: Master.js CI
+
 on:
   push:
-    branches:
-      - master
-      - main
-      - fiha
-      - fiha-02
-      - munira
-      - munira2.0
-      - tazim
-      - tazim1.0
-      - palash
-      - sakib-01
-      - sakib-02
+    branches: [ "master" ]
   pull_request:
-    branches:
-      - master
-      - main
-      - fiha
-      - fiha-02
-      - munira
-      - munira2.0
-      - tazim
-      - tazim1.0
-      - palash
-      - sakib-01
-      - sakib-02
- 
+    branches: [ "master" ]
+
 jobs:
   build:
-    runs-on: windows-latest  # Specify the Windows operating system
 
-    env:
-      DATABASE_URL: ${{ secrets.DATABASE_URL }}
-      API_KEY: ${{ secrets.API_KEY }}
- 
+    runs-on: ubuntu-latest
+
+    strategy:
+      matrix:
+        node-version: [19.x]
+        # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
+
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v2
- 
-      - name: Set up Node.js
-        uses: actions/setup-node@v2
-        with:
-          node-version: '14'  # Specify the Node.js version we're using
- 
-      - name: Install Dependencies
-        run: npm install
-      - name: Run Tests
-        run: npm test        
+    - uses: actions/checkout@v3
+    - name: Use Node.js ${{ matrix.node-version }}
+      uses: actions/setup-node@v3
+      with:
+        node-version: ${{ matrix.node-version }}
+    
+  
+    - name: Install Backend Dependencies
+      working-directory: backend
+      run: npm install
+
+
+    - name: Install Client Dependencies
+      working-directory: client
+      run: npm install
+
+    - name: Run Backend Jest Tests
+      working-directory: backend
+      run: npm test     
 ```
 
 5.	Save the changes to the main.yml file.
