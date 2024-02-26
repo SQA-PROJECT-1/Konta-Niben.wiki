@@ -26,4 +26,4 @@
 
 ## 8. Continuous integration
 
-[![CI](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Continuous%20Integration%20Testing.pdf)
+[![CI](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/check-it-out.svg)](https://github.com/SQA-PROJECT-1/Konta-Niben/blob/main/resources/Study%20on%20Continuous%20Integration%20Testing(updated).pdf)
